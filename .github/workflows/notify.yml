@@ -3,7 +3,7 @@ name: Notify hoofdrepo bij wijziging
 on:
   push:
     branches:
-      - main
+      - master
 
 jobs:
   notify:
@@ -11,7 +11,7 @@ jobs:
     steps:
       - name: Trigger deploy lexerim-website
         run: |
-          curl -X POST \
+          curl --fail-with-body -sS -X POST \
             -H "Authorization: token ${{ secrets.GH_PAT }}" \
             -H "Accept: application/vnd.github.v3+json" \
             https://api.github.com/repos/Lexerim/Website/dispatches \
