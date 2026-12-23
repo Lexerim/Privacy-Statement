@@ -44,7 +44,7 @@ Lexerim neemt geen besluiten op basis van geautomatiseerde verwerking die aanzie
 
 ## Hoe lang we persoonsgegevens bewaren
 - **Facturen en administratie:** in ieder geval zo lang als de wet dat voorschrijft. Voor de basisadministratie is dat 7 jaar.
-- **Contactgegevens en berichten:** zolang de dienstverlening loopt, en daarna alleen zolang dat nodig is om deze af te ronden of omdat een wettelijke bewaartermijn geldt.
+- **Contactgegevens en e-mail:** zolang u klant bent, en daarna zolang dat nodig is om vragen te beantwoorden, lopende afspraken na te komen of mogelijke geschillen af te handelen. E-mail die bij onze administratie hoort, bewaren wij net zo lang als de administratie. U kunt ons altijd vragen om uw gegevens eerder te verwijderen.
 - **IP-adressen:** wij houden zelf geen logbestanden met IP-adressen bij. Bij het inloggen op onze facturatieomgeving wordt een IP-adres kort vastgehouden om herhaalde inlogpogingen te beperken.
 
 ## Delen van persoonsgegevens met derden
@@ -53,15 +53,13 @@ Wij delen persoonsgegevens alleen met partijen die wij nodig hebben voor onze di
 | Partij | Waarvoor |
 |---|---|
 | [Cloudflare](https://www.cloudflare.com/privacypolicy/) | Hosting en beveiliging van onze website, de facturatieomgeving en websites van klanten, en opslag van back-ups |
-| [mijn.host](https://mijn.host/privacy-policy/) | Hosting van een website van een klant |
+| Andere hostingproviders | Hosting van websites |
 | [Apple (iCloud)](https://www.apple.com/legal/privacy/nl/) | E-mail |
 | [Microsoft (OneDrive)](https://www.microsoft.com/nl-nl/privacy/privacystatement) | Inkoop- en verkoopfacturen en back-up van de boekhouding |
 | [Google (Fonts)](https://policies.google.com/privacy?hl=nl) | Lettertypes in de facturatieomgeving. Google ontvangt daarbij het IP-adres van wie daar inlogt |
 
-De boekhouding zelf houden wij bij in software op onze eigen computer.
-
 ## Doorgifte buiten de Europese Economische Ruimte
-Cloudflare, Apple, Microsoft en Google zijn Amerikaanse bedrijven. Daardoor kunnen gegevens ook buiten de Europese Economische Ruimte worden verwerkt, onder meer in de Verenigde Staten. Ook mijn.host maakt gebruik van partijen buiten de EER. Deze doorgifte is gebaseerd op een adequaatheidsbesluit van de Europese Commissie, zoals het EU-US Data Privacy Framework, of op de standaardcontractbepalingen van de Europese Commissie. In de privacyverklaringen hierboven leest u per partij hoe dit geregeld is.
+Cloudflare, Apple, Microsoft en Google zijn Amerikaanse bedrijven. Daardoor kunnen gegevens ook buiten de Europese Economische Ruimte worden verwerkt, onder meer in de Verenigde Staten. Ook andere hostingproviders kunnen partijen buiten de EER inschakelen. Deze doorgifte is gebaseerd op een adequaatheidsbesluit van de Europese Commissie, zoals het EU-US Data Privacy Framework, of op de standaardcontractbepalingen van de Europese Commissie. In de gelinkte privacyverklaringen leest u hoe dit per partij geregeld is.
 
 ## Cookies, of vergelijkbare technieken, die wij gebruiken
 Wij gebruiken alleen cookies die nodig zijn voor beveiliging en om te kunnen inloggen. Wij gebruiken geen advertentie- of trackingcookies.
