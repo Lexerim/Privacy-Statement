@@ -1,6 +1,6 @@
 # Privacy Statement
 
-Lexerim (Raimond van Mouche) is verantwoordelijk voor de verwerking van persoonsgegevens die in deze verklaring staat beschreven.
+Lexerim is verantwoordelijk voor de verwerking van persoonsgegevens die in deze verklaring staat beschreven.
 
 - Adres: Cavaleriestraat 9, 6135 JM Sittard
 - KvK: 56853777
