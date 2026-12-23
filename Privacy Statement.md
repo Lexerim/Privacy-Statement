@@ -4,7 +4,7 @@ Lexerim is verantwoordelijk voor de verwerking van persoonsgegevens die in deze 
 
 - Adres: Cavaleriestraat 9, 6135 JM Sittard
 - KvK: 56853777
-- E-mail: raimond@lexerim.com
+- E-mail: raimond at lexerim dot com
 
 ## Persoonsgegevens die wij verwerken
 Lexerim verwerkt persoonsgegevens doordat u gebruik maakt van onze diensten of omdat u deze zelf aan ons verstrekt. Het gaat om:
@@ -21,7 +21,7 @@ Zonder uw naam, adres en factuurgegevens kunnen wij geen overeenkomst uitvoeren 
 ## Bijzondere en/of gevoelige persoonsgegevens die wij verwerken
 Wij verwerken geen bijzondere persoonsgegevens.
 
-Onze website is niet bestemd voor bezoekers onder de 16 jaar. Bent u er als ouder van overtuigd dat uw kind zonder toestemming persoonsgegevens met ons heeft gedeeld, neem dan contact met ons op via raimond@lexerim.com.
+Onze website is niet bestemd voor bezoekers onder de 16 jaar. Bent u er als ouder van overtuigd dat uw kind zonder toestemming persoonsgegevens met ons heeft gedeeld, neem dan contact met ons op via raimond at lexerim dot com.
 
 ## Met welk doel en op welke grondslag wij persoonsgegevens verwerken
 
@@ -56,10 +56,9 @@ Wij delen persoonsgegevens alleen met partijen die wij nodig hebben voor onze di
 | Andere hostingproviders | Hosting van websites |
 | [Apple (iCloud)](https://www.apple.com/legal/privacy/nl/) | E-mail |
 | [Microsoft (OneDrive)](https://www.microsoft.com/nl-nl/privacy/privacystatement) | Inkoop- en verkoopfacturen en back-up van de boekhouding |
-| [Google (Fonts)](https://policies.google.com/privacy?hl=nl) | Lettertypes in de facturatieomgeving. Google ontvangt daarbij het IP-adres van wie daar inlogt |
 
 ## Doorgifte buiten de Europese Economische Ruimte
-Cloudflare, Apple, Microsoft en Google zijn Amerikaanse bedrijven. Daardoor kunnen gegevens ook buiten de Europese Economische Ruimte worden verwerkt, onder meer in de Verenigde Staten. Ook andere hostingproviders kunnen partijen buiten de EER inschakelen. Deze doorgifte is gebaseerd op een adequaatheidsbesluit van de Europese Commissie, zoals het EU-US Data Privacy Framework, of op de standaardcontractbepalingen van de Europese Commissie. In de gelinkte privacyverklaringen leest u hoe dit per partij geregeld is.
+Cloudflare, Apple en Microsoft zijn Amerikaanse bedrijven. Daardoor kunnen gegevens ook buiten de Europese Economische Ruimte worden verwerkt, onder meer in de Verenigde Staten. Ook andere hostingproviders kunnen partijen buiten de EER inschakelen. Deze doorgifte is gebaseerd op een adequaatheidsbesluit van de Europese Commissie, zoals het EU-US Data Privacy Framework, of op de standaardcontractbepalingen van de Europese Commissie. In de gelinkte privacyverklaringen leest u hoe dit per partij geregeld is.
 
 ## Cookies, of vergelijkbare technieken, die wij gebruiken
 Wij gebruiken alleen cookies die nodig zijn voor beveiliging en om te kunnen inloggen. Wij gebruiken geen advertentie- of trackingcookies.
@@ -81,7 +80,7 @@ U heeft het recht om:
 - bezwaar te maken tegen verwerking op grond van ons gerechtvaardigd belang;
 - gegevens die u zelf heeft verstrekt over te laten dragen aan uzelf of een ander.
 
-Stuur hiervoor een bericht naar raimond@lexerim.com of een brief naar ons postadres. We reageren zo snel mogelijk, en uiterlijk binnen een maand.
+Stuur hiervoor een bericht naar raimond at lexerim dot com of een brief naar ons postadres. We reageren zo snel mogelijk, en uiterlijk binnen een maand.
 
 ### Controle van uw identiteit
 Wij willen zeker weten dat we gegevens niet aan de verkeerde persoon geven. Meestal is het genoeg als u het verzoek doet vanaf het e-mailadres dat bij ons bekend is. Twijfelen wij aan uw identiteit, dan mogen wij om een extra controle vragen. Wij kiezen de lichtste controle die volstaat, bijvoorbeeld:
